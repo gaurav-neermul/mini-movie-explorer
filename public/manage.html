@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Manage Movies</h1>
+
+        <p class="subtitle">Add, update and delete movies.</p>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+        </nav>
+
+        <div class="card">
+
+            <h2>Add Movie</h2>
+
+            <label for="addTitle">Title</label>
+            <input type="text" id="addTitle">
+
+            <label for="addGenre">Genre</label>
+            <input type="text" id="addGenre">
+
+            <label for="addYear">Year</label>
+            <input type="number" id="addYear">
+
+            <label for="addRating">Rating</label>
+            <input type="number" id="addRating" step="0.1">
+
+            <button id="addBtn">Add Movie</button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Update Movie</h2>
+
+            <label for="updateId">Movie ID</label>
+            <input type="number" id="updateId">
+
+            <label for="updateTitle">Title</label>
+            <input type="text" id="updateTitle">
+
+            <label for="updateGenre">Genre</label>
+            <input type="text" id="updateGenre">
+
+            <label for="updateYear">Year</label>
+            <input type="number" id="updateYear">
+
+            <label for="updateRating">Rating</label>
+            <input type="number" id="updateRating" step="0.1">
+
+            <button id="updateBtn">Update Movie</button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Delete Movie</h2>
+
+            <div class="inline-row">
+
+                <input type="number" id="deleteId" placeholder="Movie ID">
+
+                <button id="deleteBtn">Delete Movie</button>
+
+            </div>
+
+        </div>
+
+        <p id="manageMessage"></p>
+
+    </div>
+
+    <script src="manage.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Movies</h1>
+
+        <p class="subtitle">Browse all movies or filter them by genre.</p>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="manage.html">Manage Movies</a>
+        </nav>
+
+        <div class="card">
+            <label for="genreFilter">Filter by Genre</label>
+            <select id="genreFilter">
+                <option value="all">All</option>
+                <option value="Action">Action</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Drama">Drama</option>
+            </select>
+            <button id="loadBtn">Load Movies</button>
+            <p id="message"></p>
+            <div id="movieList" class="list-grid"></div>
+        </div>
+
+    </div>
+
+    <script src="movies.js"></script>
+</body>
+
+</html>
