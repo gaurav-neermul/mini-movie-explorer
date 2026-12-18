@@ -116,7 +116,7 @@ mini-movie-explorer/
 ## Clone the repository
 
 ```bash
-git clone https://github.com/Gaurav-WB/mini-movie-explorer.git
+git clone https://github.com/Gaurav-neermul/mini-movie-explorer.git
 ```
 
 Navigate into the project.
@@ -365,7 +365,7 @@ This project is licensed under the **MIT License**.
 
 **Gaurav Neermul**
 
-- **GitHub:** https://github.com/Gaurav-WB
+- **GitHub:** https://github.com/Gaurav-neermul
 - **LinkedIn:** https://www.linkedin.com/in/gaurav-neermul-ng/
 
 ---
